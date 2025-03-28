@@ -29,4 +29,4 @@ If you prefer using UPM, you can install it directly via Git URL.
 
 ---
 
-[🚀 Getting Started]()
+[🚀 Getting Started](https://github.com/dennis112999/Screenshot-Tool-for-Unity/wiki/%F0%9F%9A%80-Getting-Started)
