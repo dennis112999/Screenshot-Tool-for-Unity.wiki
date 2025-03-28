@@ -19,5 +19,5 @@ Supports high-resolution capture, scale factor, and multiple output formats (PNG
 
 ---
 
-[📦 Installation]() | 
-[🚀 Getting Started]()
+[📦 Installation](https://github.com/dennis112999/Screenshot-Tool-for-Unity/wiki/%F0%9F%93%A6-Installation) | 
+[🚀 Getting Started](https://github.com/dennis112999/Screenshot-Tool-for-Unity/wiki/%F0%9F%9A%80-Getting-Started)
